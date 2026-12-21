@@ -1,5 +1,6 @@
 {
-    "version": "1.0.2",
-    "url": "https://github.com/cloosssseez/MazzCleaner/releases/download/v1.0.2/MazzCleaner.exe",
-    "changelog": "Ajout du scanner de doublons et optimisation de la grille d'accueil 3x3."
+  "version": "1.0.2",
+  "url": "https://github.com/cloosssseez/MazzCleaner/releases/download/v1.0.2/MazzCleaner.zip",
+  "changelog": "Ajout du scanner de doublons et optimisation de la grille d'accueil 3x3."
 }
+
